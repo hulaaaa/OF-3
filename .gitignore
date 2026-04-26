@@ -1,0 +1,12 @@
+
+data/
+inbox/
+*.tmp
+
+bin/
+obj/
+
+.vs/
+*.user
+.idea/
+*.suo
